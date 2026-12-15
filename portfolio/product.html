@@ -294,7 +294,7 @@ main{max-width:1320px!important;padding-top:100px!important}.new-hero{padding:50
    #toolkit.toolkit{display:block!important;padding:0 0 12px!important;margin-top:12px!important}#toolkit .section-topline{margin-bottom:10px!important}#toolkit .kit-lines{display:block}#toolkit .kit-line{display:grid;grid-template-columns:28px minmax(140px,190px) 1fr;gap:14px;align-items:baseline;border-bottom:1px solid #e5e5e5;padding:13px 8px;transition:background .2s}#toolkit .kit-line:hover{background:#f7f7f7}#toolkit .kit-line i{font-size:15px;color:#333}#toolkit .kit-line h3{font-size:14px!important;font-weight:700;margin:0!important;letter-spacing:0!important}#toolkit .kit-line p{font-size:13px!important;line-height:1.65!important;color:#444;margin:0!important;max-width:none!important}@media(max-width:650px){#toolkit .kit-line{grid-template-columns:22px 1fr;gap:5px 10px;padding:12px 0}#toolkit .kit-line p{grid-column:2}}@media(prefers-reduced-motion:reduce){#toolkit .kit-line{transition:none}}
   </style>
   <style id="affiliation-refresh">
-   .affiliations{margin-top:28px}.aff-label{font-size:10px;font-weight:700;letter-spacing:.13em;color:#666;margin-bottom:20px}.aff-logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}.aff-logo{display:flex;align-items:center;gap:7px;color:#333;line-height:1.12;font-size:17px;font-weight:650}.aff-logo small{display:block;font-size:12px;font-weight:400;color:#555}.aff-logo.ibm{display:block}.aff-logo.ibm svg{display:block}.aff-logo.cmu{font-family:Georgia,serif;font-size:16px;font-weight:700}.hero-grid{grid-template-columns:1fr!important}.hero-grid .affiliations{margin-top:32px}.research-affiliations .affiliations{margin-top:35px}.research-affiliations .aff-logos{gap:22px}@media(max-width:650px){.aff-logos{gap:18px}.aff-logo{font-size:15px}}
+   .affiliations{margin-top:28px}.aff-label{font-size:10px;font-weight:700;letter-spacing:.13em;color:#666;margin-bottom:20px}.aff-logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}.aff-logo{display:flex;align-items:center;gap:7px;color:#333;line-height:1.12;font-size:17px;font-weight:650}.aff-logo small{display:block;font-size:12px;font-weight:400;color:#555}.aff-logo.ibm{display:block}.aff-logo.ibm svg{display:block;margin-bottom:-3px}.aff-logo .ms-word{display:block;line-height:1}.aff-logo .ms-word small{margin-top:0;line-height:1}.aff-logo.ibm small{line-height:1;margin-top:0}.aff-logo.cmu{color:#C41230;font-family:Georgia,serif;font-size:16px;font-weight:700}.hero-grid{grid-template-columns:1fr!important}.hero-grid .affiliations{margin-top:32px}.research-affiliations .affiliations{margin-top:35px}.research-affiliations .aff-logos{gap:22px}@media(max-width:650px){.aff-logos{gap:18px}.aff-logo{font-size:15px}}
   </style>
   <style id="hero-portrait-style">
    #about .hero-grid{grid-template-columns:minmax(0,1fr) minmax(220px,310px)!important;align-items:center;gap:clamp(32px,6vw,88px)}.hero-portrait{margin:0;width:100%;max-width:310px;justify-self:end}.hero-portrait img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:8px}@media(max-width:750px){#about .hero-grid{grid-template-columns:1fr!important;gap:28px}.hero-portrait{justify-self:start;max-width:240px}}
@@ -585,8 +585,10 @@ main{max-width:1320px!important;padding-top:100px!important}.new-hero{padding:50
        <div class="aff-logos">
         <div class="aff-logo">
          <svg aria-hidden="true" height="25" viewbox="0 0 24 24" width="25">
-          <path d="M0 0h11v11H0zM13 0h11v11H13zM0 13h11v11H0zM13 13h11v11H13z" fill="#555">
-          </path>
+          <rect x="0" y="0" width="11" height="11" fill="#F25022"/>
+          <rect x="13" y="0" width="11" height="11" fill="#7FBA00"/>
+          <rect x="0" y="13" width="11" height="11" fill="#00A4EF"/>
+          <rect x="13" y="13" width="11" height="11" fill="#FFB900"/>
          </svg>
          <span class="ms-word">
           Microsoft
@@ -599,7 +601,7 @@ main{max-width:1320px!important;padding-top:100px!important}.new-hero{padding:50
          <svg aria-label="IBM" role="img" viewbox="0 0 100 42" width="65">
           <defs>
            <pattern height="5" id="ibm-stripes" patternunits="userSpaceOnUse" width="100">
-            <rect fill="#333" height="3" width="100">
+            <rect fill="#054ADA" height="3" width="100">
             </rect>
            </pattern>
           </defs>
