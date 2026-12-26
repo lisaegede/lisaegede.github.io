@@ -1615,7 +1615,7 @@ window.addEventListener('popstate',()=>routeFromHash(true));window.addEventListe
 const stage=document.querySelector('.orbit-stage'),previewTitle=document.querySelector('#preview-title'),previewText=document.querySelector('#preview-text');
 const previewPanel=stage.querySelector('.orbit-preview');
 let displayedPreview=null,requestedPreview=null,previewTimer=null;
-const previewCopy={"work":["previously: IBM, microsoft research, etc.",""],"research":["some of my research informs my product decisions",""],"notes":["thoughts threads I've been trying to untangle",""],"about":["I've always been between the world of HCI and CS",""]};
+const previewCopy={"work":["previously: IBM, microsoft research, etc.",""],"research":["my research informs my product decisions",""],"notes":["thoughts threads I've been trying to untangle",""],"about":["from CS import curiosity",""]};
 function concealPreview(){
  previewPanel.classList.remove('is-visible');
  previewPanel.setAttribute('aria-hidden','true');
