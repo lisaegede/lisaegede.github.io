@@ -1389,6 +1389,20 @@ html.home-opening-running #entrance .space-star,html.home-opening-running #entra
 @keyframes home-gather-star{from{opacity:0;translate:var(--gather-x,30px) var(--gather-y,25px)}42%{opacity:1}to{opacity:.65;translate:0 0}}
 @keyframes home-gather-background{from{opacity:0;translate:var(--gather-x,10px) var(--gather-y,10px)}to{opacity:var(--alpha,.35);translate:0 0}}
 @media(prefers-reduced-motion:reduce){html.home-opening-running #entrance *{animation-duration:1ms!important;animation-delay:0ms!important}}
+
+/* Keep the project navigation visible as its case study scrolls. */
+body:has(.case-view:not([hidden])){overflow-x:clip}
+.shell .case-breadcrumb{
+ position:sticky;top:0;z-index:20;
+ background:var(--bg);
+ padding-top:14px;margin-top:10px;
+}
+html.dark .shell .case-breadcrumb{
+ background-color:var(--bg);
+ background-image:radial-gradient(ellipse at 8% 10%,rgba(67,85,147,.24),transparent 51%),radial-gradient(ellipse at 94% 85%,rgba(110,72,128,.19),transparent 56%),linear-gradient(145deg,#101424 0%,#111a2e 50%,#181627 100%);
+ background-attachment:fixed;background-repeat:no-repeat;background-size:cover;
+}
+@media(max-width:480px){.shell .case-breadcrumb{margin-top:2px}}
 </style><script>
 /* Load the embedded fonts before revealing the name or beginning the constellation animation. */
 (function(){
